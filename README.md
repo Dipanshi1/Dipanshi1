@@ -99,7 +99,9 @@ Interested in building something interesting, collaborating on projects, or disc
   <a href="https://x.com/dipanshig28">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
   </a>
+  <a href="https://discord.com/channels/@me">
   <img src="https://img.shields.io/badge/Discord-dipanshi__gupta-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
 </p>
 
 **Building, learning, and figuring things out**
