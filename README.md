@@ -152,3 +152,7 @@ Interested in building something interesting, collaborating on projects, or disc
 </p>
 
 **Building, learning, and figuring things out**
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Dipanshi1&label=Profile%20Views&color=0e75b6&style=flat" alt="Dipanshi1" />
+</p>
