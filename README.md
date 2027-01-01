@@ -122,12 +122,13 @@ An NLP-based chatbot developed to handle university-related queries through inte
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dipanshi1&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dipanshi1&layout=compact&theme=default&hide_border=true" height="165" />
-</p>
+<img src="https://github-readme-stats.shion.dev/api?username=Dipanshi1&theme=dark&hide_border=false&include_all_commits=true&count_private=false" />
+
+<img src="https://streak-stats.demolab.com?user=Dipanshi1&theme=dark&hide_border=false" />
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Dipanshi1&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" />
 
 ---
 
