@@ -1,6 +1,6 @@
-Hey, I'm Dipanshi Gupta 👋
+# Hey, I'm Dipanshi Gupta 👋
 
-AI & Software Developer | Full-Stack Development | Backend Systems
+### AI & Software Developer | Full-Stack Development | Backend Systems
 
 I'm a Computer Science Engineering student interested in building practical software, exploring AI-powered applications, and understanding the engineering behind reliable systems.
 
@@ -8,19 +8,16 @@ I enjoy working across the development stack — from designing application inte
 
 Currently learning by building, experimenting, and turning ideas into working software.
 
-👩🏻‍💻 About Me
+---
 
-🎓 B.Tech Computer Science Engineering student.
+## 👩🏻‍💻 About Me
 
-🤖 Interested in AI/ML, LLM applications, and computer vision.
-
-💻 Building full-stack applications and backend systems.
-
-⚙️ Exploring API design, databases, authentication, and system architecture.
-
-☁️ Expanding my knowledge of cloud computing and deployment.
-
-🚀 Interested in solving practical problems through software engineering.
+- 🎓 B.Tech Computer Science Engineering student.
+- 🤖 Interested in AI/ML, LLM applications, and computer vision.
+- 💻 Building full-stack applications and backend systems.
+- ⚙️ Exploring API design, databases, authentication, and system architecture.
+- ☁️ Expanding my knowledge of cloud computing and deployment.
+- 🚀 Interested in solving practical problems through software engineering.
 
 ---
 
@@ -65,7 +62,7 @@ Currently learning by building, experimenting, and turning ideas into working so
     <img src="https://img.shields.io/badge/Discord-Connect?style=for-the-badge&logo=discord" />
   </a>
 </p>
-Portfolio: https://dipanshiigupta.vercel.app/
+- 🌐 [Portfolio](https://dipanshiigupta.vercel.app/)
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Dipanshi1&label=Profile%20Views&color=0e75b6&style=flat" alt="Dipanshi1" />
