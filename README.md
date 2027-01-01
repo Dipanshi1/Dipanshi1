@@ -1,21 +1,26 @@
-# Hey, I'm Dipanshi👋
+Hey, I'm Dipanshi Gupta 👋
 
-### AI & Full-Stack Developer | Backend | Exploring Cloud
+AI & Software Developer | Full-Stack Development | Backend Systems
 
-I'm a B.Tech Computer Science student who enjoys building real-world applications and understanding how systems work beyond just writing code.
+I'm a Computer Science Engineering student interested in building practical software, exploring AI-powered applications, and understanding the engineering behind reliable systems.
 
-I work across **AI/ML, full-stack development, and backend engineering**, and I'm currently expanding into **cloud computing and cloud-native technologies** through hands-on projects.
+I enjoy working across the development stack — from designing application interfaces and building APIs to integrating intelligent features and experimenting with system architecture.
 
----
+Currently learning by building, experimenting, and turning ideas into working software.
 
-## 👩‍💻 About Me
+👩🏻‍💻 About Me
 
-- 🎓 B.Tech Computer Science student passionate about **AI, backend systems, and full-stack development**
-- 🤖 Building applications involving **AI/ML, computer vision, and intelligent automation**
-- 💻 Working across **frontend, backend, APIs, databases, and application development**
-- ☁️ Exploring **cloud computing, deployment, containers, and cloud-native development**
-- 🏗️ Interested in **system design, scalable backend systems, and developer tools**
-- 🚀 I learn by building — turning ideas and problems into working products
+🎓 B.Tech Computer Science Engineering student.
+
+🤖 Interested in AI/ML, LLM applications, and computer vision.
+
+💻 Building full-stack applications and backend systems.
+
+⚙️ Exploring API design, databases, authentication, and system architecture.
+
+☁️ Expanding my knowledge of cloud computing and deployment.
+
+🚀 Interested in solving practical problems through software engineering.
 
 ---
 
