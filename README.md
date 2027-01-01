@@ -60,59 +60,6 @@ I believe in learning by building, experimenting, and understanding how things w
 
 ---
 
-## 🚀 Featured Projects
-
-### 01. ManakSetu — Procurement Intelligence Platform
-
-An AI-oriented platform designed to connect procurement requirements with relevant Indian Standards, regulations, and supporting evidence.
-
-- Contributed to frontend development and interface implementation.
-- Integrated FastAPI endpoints into the application.
-- Worked on presenting complex standards-related information through a structured interface.
-
-🔗 [Live Project](https://project-manak-setu.vercel.app/)
-
-`React` `FastAPI` `AI/ML`
-
-### 02. Arbiter — Adaptive Compute Allocation for Multi-LLM Systems
-
-A research-oriented project exploring adaptive workload allocation across multiple language models, considering cost, quality, latency, and reliability.
-
-- Built an evaluation framework using synthetic workload replay.
-- Implemented model-routing policies and experiment tracking.
-- Worked on telemetry, cost accounting, and deterministic evaluation.
-- Focused on reproducibility rather than claiming unverified real-world performance improvements.
-
-🔗 [GitHub Repository](ADD_ARBITER_REPOSITORY_URL)
-
-`Python` `LLM Systems` `Evaluation Frameworks`
-
-### 03. SightLoop — Computer Vision Inspection System
-
-An experimental, local-first computer vision project exploring surface-defect inspection using OpenCV.
-
-- Worked on image-processing and inspection pipeline development.
-- Experimented with reference-based inspection approaches.
-- Explored computer vision techniques for identifying surface variations.
-
-🔗 [GitHub Repository](https://github.com/Dipanshi1/SightLoop)
-
-`Python` `OpenCV` `Computer Vision`
-
-### 04. University Student Support Chatbot
-
-An NLP-based chatbot developed to handle university-related queries through intent classification and text processing.
-
-- Worked with TF-IDF and machine-learning-based text classification.
-- Developed an intent-based query handling system.
-- Built an interactive interface using Streamlit.
-
-🔗 [GitHub Repository](https://github.com/Dipanshi1/ai_chatbot_system)
-
-`Python` `NLP` `Scikit-learn` `Streamlit`
-
----
-
 ## 🌱 Currently Exploring
 
 - AI engineering and LLM-powered applications.
@@ -143,12 +90,16 @@ Interested in building something interesting, collaborating on projects, or disc
   <a href="mailto:dipanshiigupta@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://dipanshiigupta.vercel.app/">
+  <a href="https://dipanshigupta.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://github.com/Dipanshi1">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://x.com/dipanshig28">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Discord-dipanshi__gupta-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </p>
 
 **Building, learning, and figuring things out**
